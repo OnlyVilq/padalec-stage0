@@ -65,7 +65,7 @@
           "min_thickness": 0.25,
           "pad_connection": 1,
           "remove_islands": 1,
-          "thermal_relief_gap": 0.1,
+          "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.8
         }
       },
@@ -995,7 +995,7 @@
         "uuid": "42a0f1b1-aae8-47cf-a169-752d0b6d3e8d"
       }
     ],
-    "used_designators": "#PWR1-213,BT1-6,C1-137,D1-18,F1,FB1-2,FL1-19,J1-11,JP1-9,L1-7,P1,Q1-10,R1-168,SW1,TH1-2,TP1-9,U1-31,Y1-5,con1-2",
+    "used_designators": "#PWR1-218,BT1-6,C1-137,D1-19,F1,FB1-2,FL1-19,J1-11,JP1-9,L1-7,P1,Q1-10,R1-168,SW1,TH1-2,TP1-9,U1-31,Y1-5,con1-2,u27",
     "variants": []
   },
   "sheets": [
@@ -1112,8 +1112,8 @@
       "3V3_4"
     ],
     [
-      "b050d483-d5f7-4aac-94a3-e4f1b1293950",
-      "HDMI_tx"
+      "f8e230f6-e794-464b-afda-64babd95dcfa",
+      "1v8"
     ],
     [
       "5d56ecdb-32eb-4d07-a9dd-669fc2e3db1b",

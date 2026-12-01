@@ -48,16 +48,6 @@
 		)
 		(uuid "39683e91-f0c6-423a-b8ff-6e8a723b7f46")
 	)
-	(text "Footprint do przetwornic znaleźć/zrobić"
-		(exclude_from_sim no)
-		(at 236.982 108.966 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "44e38591-dd8a-4a5b-a964-8ecf3f4c48a0")
-	)
 	(text "rachunek napięcia 1v8:\npull up na SD\ndzielnik w Audio Jacku\nzegar PCIe (30mA max)\n"
 		(exclude_from_sim no)
 		(at 138.43 27.686 0)
@@ -1182,52 +1172,6 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d"
 					(page "9")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 252.73 143.51)
-		(size 19.05 15.24)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "b050d483-d5f7-4aac-94a3-e4f1b1293950")
-		(property "Sheetname" "HDMI_tx"
-			(at 252.73 142.7984 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "HDMI_tx.kicad_sch"
-			(at 252.73 159.3346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d"
-					(page "29")
 				)
 			)
 		)

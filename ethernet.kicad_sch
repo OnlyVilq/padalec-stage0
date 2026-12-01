@@ -161,8 +161,12 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Filter:Choke_Schaffner_RN102-0.3-02-22M"
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
+				(offset 0.254)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -170,8 +174,18 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "FL"
-				(at 0 5.08 0)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -180,17 +194,7 @@
 					)
 				)
 			)
-			(property "Value" "Choke_Schaffner_RN102-0.3-02-22M"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -201,7 +205,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -212,7 +216,7 @@
 					)
 				)
 			)
-			(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
+			(property "Description" "Resistor, small symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -223,7 +227,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "common-mode common mode choke powerline power line filter"
+			(property "ki_keywords" "R resistor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -234,7 +238,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Choke*Schaffner*RN102*"
+			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -245,225 +249,24 @@
 					)
 				)
 			)
-			(symbol "Choke_Schaffner_RN102-0.3-02-22M_1_1"
-				(circle
-					(center -3.048 1.524)
-					(radius 0.254)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center -3.048 -1.27)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.032) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -2.54 0.508) (xy 2.54 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.032) (xy -2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 2.032)
-					(mid -2.032 1.5262)
-					(end -2.54 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.54 -2.032)
-					(mid -2.032 -1.5262)
-					(end -1.524 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.508 2.032)
-					(mid -1.016 1.5262)
-					(end -1.524 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 -2.032)
-					(mid -1.016 -1.5262)
-					(end -0.508 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.508 2.032)
-					(mid 0 1.5262)
-					(end -0.508 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.508 -2.032)
-					(mid 0 -1.5262)
-					(end 0.508 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 2.032)
-					(mid 1.016 1.5262)
-					(end 0.508 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.508 -2.032)
-					(mid 1.016 -1.5262)
-					(end 1.524 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.54 2.032)
-					(mid 2.032 1.5262)
-					(end 1.524 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 -2.032)
-					(mid 2.032 -1.5262)
-					(end 2.54 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.508) (xy -2.54 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.032) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "R_Small_1_1"
 				(pin passive line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "1"
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -479,9 +282,9 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "2"
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -489,42 +292,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3701,10 +3468,6 @@
 		(color 0 0 0 0)
 		(uuid "a4554657-0181-4ce2-9595-1d082bf0f917")
 	)
-	(no_connect
-		(at 187.96 77.47)
-		(uuid "48e6708b-eed3-425c-9cbd-cea3363ee26f")
-	)
 	(bus_entry
 		(at 99.06 111.76)
 		(size 2.54 -2.54)
@@ -3867,6 +3630,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 85.09) (xy 185.42 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13e39921-2faf-4c53-af25-a5e2e0b05d03")
+	)
+	(wire
+		(pts
 			(xy 101.6 109.22) (xy 104.14 109.22)
 		)
 		(stroke
@@ -3934,16 +3707,6 @@
 			(type default)
 		)
 		(uuid "23a51b8e-2915-4ac5-83f2-de77ed6fd885")
-	)
-	(wire
-		(pts
-			(xy 170.18 73.66) (xy 187.96 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25186eab-98b6-4d58-bdf6-cea1f310bf01")
 	)
 	(wire
 		(pts
@@ -4017,7 +3780,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 66.04) (xy 160.02 66.04)
+			(xy 167.64 66.04) (xy 187.96 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4034,16 +3797,6 @@
 			(type default)
 		)
 		(uuid "3caf0dd0-4c0b-4f5a-a603-51a7d3c4e894")
-	)
-	(wire
-		(pts
-			(xy 170.18 68.58) (xy 187.96 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e4ffed4-367a-4ab8-815c-c36465ec9e99")
 	)
 	(wire
 		(pts
@@ -4067,16 +3820,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 60.96) (xy 187.96 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46532b5a-c7d8-46c3-bd78-8e5c942c3f57")
-	)
-	(wire
-		(pts
 			(xy 233.68 55.88) (xy 233.68 45.72)
 		)
 		(stroke
@@ -4097,17 +3840,17 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 66.04) (xy 187.96 66.04)
+			(xy 205.74 87.63) (xy 205.74 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "56d63268-8aaf-4a09-a390-feac762536d7")
+		(uuid "50229abf-3e11-4f22-8428-6fe6f19f7434")
 	)
 	(wire
 		(pts
-			(xy 157.48 58.42) (xy 160.02 58.42)
+			(xy 167.64 58.42) (xy 187.96 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4117,7 +3860,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 45.72) (xy 160.02 45.72)
+			(xy 167.64 45.72) (xy 187.96 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4157,16 +3900,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 50.8) (xy 187.96 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69ba551e-3adc-4bf3-87df-5ceecc20ce49")
-	)
-	(wire
-		(pts
 			(xy 101.6 63.5) (xy 113.03 63.5)
 		)
 		(stroke
@@ -4187,7 +3920,17 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 68.58) (xy 160.02 68.58)
+			(xy 187.96 77.47) (xy 185.42 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "743a9425-96cd-46e1-a988-06e6f0598c3f")
+	)
+	(wire
+		(pts
+			(xy 167.64 68.58) (xy 187.96 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4227,7 +3970,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 53.34) (xy 160.02 53.34)
+			(xy 167.64 53.34) (xy 187.96 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4237,7 +3980,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 50.8) (xy 160.02 50.8)
+			(xy 167.64 50.8) (xy 187.96 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4264,6 +4007,26 @@
 			(type default)
 		)
 		(uuid "a13275df-1d7d-4e95-8c27-07a201ec9002")
+	)
+	(wire
+		(pts
+			(xy 129.54 30.48) (xy 129.54 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6de67ae-a2cf-452f-8ac0-392d9ab2cd8b")
+	)
+	(wire
+		(pts
+			(xy 185.42 77.47) (xy 185.42 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9b3730c-24cb-48ad-8f21-d34a7c6b7fd1")
 	)
 	(wire
 		(pts
@@ -4347,33 +4110,13 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 73.66) (xy 160.02 73.66)
+			(xy 167.64 73.66) (xy 187.96 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d73b129e-7643-4295-9df7-146c6a250563")
-	)
-	(wire
-		(pts
-			(xy 170.18 58.42) (xy 187.96 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da861eaa-8bc2-442c-972a-5de8e5b83cb0")
-	)
-	(wire
-		(pts
-			(xy 170.18 45.72) (xy 187.96 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd20ddc1-bc8e-4ee5-959b-ce929df52804")
 	)
 	(wire
 		(pts
@@ -4447,17 +4190,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 53.34) (xy 187.96 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc1f9ca1-7a6f-44ce-a023-7d5d61d16434")
-	)
-	(wire
-		(pts
-			(xy 157.48 60.96) (xy 160.02 60.96)
+			(xy 167.64 60.96) (xy 187.96 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4466,7 +4199,7 @@
 		(uuid "fc524a66-c23b-4361-a3f2-0314f913718b")
 	)
 	(label "U10_4"
-		(at 157.48 50.8 180)
+		(at 167.64 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4476,7 +4209,7 @@
 		(uuid "16b47593-3d72-4ede-915a-7643721a9035")
 	)
 	(label "U11_6"
-		(at 157.48 60.96 180)
+		(at 167.64 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4506,7 +4239,7 @@
 		(uuid "2b8ff73b-1e2b-4270-bef7-f65240a3a173")
 	)
 	(label "U10_6"
-		(at 157.48 45.72 180)
+		(at 167.64 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4536,7 +4269,7 @@
 		(uuid "5b84a3da-a22c-406d-b2d0-96e39df60746")
 	)
 	(label "U11_4"
-		(at 157.48 58.42 180)
+		(at 167.64 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4616,7 +4349,7 @@
 		(uuid "95de9580-0ea6-45e1-898e-4047e308f91a")
 	)
 	(label "U12_6"
-		(at 157.48 68.58 180)
+		(at 167.64 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4666,7 +4399,7 @@
 		(uuid "bc5ddaf0-d20f-4bb3-8d19-d9f71e2839c1")
 	)
 	(label "U11_4"
-		(at 157.48 66.04 180)
+		(at 167.64 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4676,7 +4409,7 @@
 		(uuid "be661306-54a9-45d1-8c80-fc40e6d54640")
 	)
 	(label "U11_6"
-		(at 157.48 53.34 180)
+		(at 167.64 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4736,7 +4469,7 @@
 		(uuid "f8f3dd74-3c2a-42b1-a1f3-31d5960e9e4b")
 	)
 	(label "U12_4"
-		(at 157.48 73.66 180)
+		(at 167.64 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4849,84 +4582,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 129.54 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "042e49a1-abdc-481c-b351-d48b3314e8ec")
-		(property "Reference" "#PWR083"
-			(at 129.54 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 129.54 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 129.54 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "52ca0589-f175-4c76-b5e1-3ddfd52b10c2")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
-					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 233.68 39.37 0)
 		(unit 1)
@@ -4999,6 +4654,88 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
 					(reference "#PWR085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 129.54 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0abc7c74-af91-41d3-a97e-dcdb8b4328ba")
+		(property "Reference" "R152"
+			(at 132.08 34.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DNP"
+			(at 132.08 36.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 129.54 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "288b4743-a2cf-45a8-957d-b115177cef25")
+		)
+		(pin "2"
+			(uuid "5f1f6681-c5e1-4a6f-b350-f8057555248c")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
+					(reference "R152")
 					(unit 1)
 				)
 			)
@@ -5096,8 +4833,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Filter:Choke_Schaffner_RN102-0.3-02-22M")
-		(at 165.1 48.26 0)
+		(lib_id "power:VBUS")
+		(at 129.54 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5105,29 +4842,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "30d7df9b-0116-43a8-b463-ac981a136b23")
-		(property "Reference" "FL1"
-			(at 171.958 44.958 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 140.208 47.752 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
-			(at 165.1 48.26 0)
+		(fields_autoplaced yes)
+		(uuid "4066818a-9088-4797-99c6-93beb1327682")
+		(property "Reference" "#PWR083"
+			(at 129.54 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5137,8 +4855,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
-			(at 165.1 48.26 0)
+		(property "Value" "VBUS"
+			(at 129.54 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5148,8 +4876,8 @@
 				)
 			)
 		)
-		(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
-			(at 165.1 48.26 0)
+		(property "Datasheet" ""
+			(at 129.54 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5159,107 +4887,24 @@
 				)
 			)
 		)
-		(pin "4"
-			(uuid "f8cf996d-1a28-4663-b522-af5630c02a1a")
-		)
-		(pin "3"
-			(uuid "cf76a815-63e1-421f-942b-df021085c135")
-		)
-		(pin "2"
-			(uuid "0a71242c-4b4b-449c-9b30-544a85b9c07d")
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 129.54 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "db75418d-aa9c-4e34-a4f6-fd80562c46d1")
+			(uuid "40791ab4-e325-498b-baa8-e02481b12a63")
 		)
 		(instances
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
-					(reference "FL1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Filter:Choke_Schaffner_RN102-0.3-02-22M")
-		(at 165.1 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "338c0097-da17-4ed9-baa9-22f922753d1e")
-		(property "Reference" "FL4"
-			(at 172.212 67.564 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 164.719 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
-			(at 165.1 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
-			(at 165.1 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
-			(at 165.1 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "70c6ded6-cd08-43f4-b081-7407d13afac7")
-		)
-		(pin "2"
-			(uuid "eb4eb984-731a-4436-96f2-bdfd4f7f8007")
-		)
-		(pin "4"
-			(uuid "3ccf237f-8845-459e-a12d-878e43b05e6a")
-		)
-		(pin "1"
-			(uuid "634ea303-28fe-410b-bf42-138210c1134a")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
-					(reference "FL4")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -5422,93 +5067,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Filter:Choke_Schaffner_RN102-0.3-02-22M")
-		(at 165.1 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "98918a36-f28f-452a-b2c6-b3213fe10e60")
-		(property "Reference" "FL3"
-			(at 172.212 59.944 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 164.719 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
-			(at 165.1 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
-			(at 165.1 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
-			(at 165.1 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "2f1252a3-303e-4ee9-ad0e-152efc802bc2")
-		)
-		(pin "2"
-			(uuid "5f8609f5-add2-41dd-9624-df608564c9e5")
-		)
-		(pin "4"
-			(uuid "f569f49b-8fce-4a04-b82a-a23dacbf097e")
-		)
-		(pin "1"
-			(uuid "67c7ebca-eae1-44ca-aa16-483fd3fb6ac4")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
-					(reference "FL3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 205.74 81.28 0)
+		(at 185.42 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5517,9 +5077,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9a83b142-53e3-4a0d-b048-f1ebc678c7f4")
-		(property "Reference" "#PWR084"
-			(at 205.74 87.63 0)
+		(uuid "902c9881-f62c-4f39-98b7-9f71a398f5e6")
+		(property "Reference" "#PWR0218"
+			(at 185.42 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5530,7 +5090,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 86.36 0)
+			(at 185.42 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5540,7 +5100,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 81.28 0)
+			(at 185.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5551,7 +5111,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 81.28 0)
+			(at 185.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5562,7 +5122,85 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 81.28 0)
+			(at 185.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6168bd99-beb2-472b-859d-6adecd9b73a5")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
+					(reference "#PWR0218")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a83b142-53e3-4a0d-b048-f1ebc678c7f4")
+		(property "Reference" "#PWR084"
+			(at 205.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5670,91 +5308,6 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
 					(reference "U10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Filter:Choke_Schaffner_RN102-0.3-02-22M")
-		(at 165.1 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b553800e-7991-4b11-84cd-d7283c5379de")
-		(property "Reference" "FL2"
-			(at 172.212 52.578 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 140.208 55.626 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
-			(at 165.1 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
-			(at 165.1 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
-			(at 165.1 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "5be33d60-09c3-45ad-ac5f-2922a1f79a9a")
-		)
-		(pin "3"
-			(uuid "dff90648-3ea2-439f-b84a-727e9bb2a660")
-		)
-		(pin "2"
-			(uuid "dc3d16b9-4f82-4395-92f2-9d8d2320519a")
-		)
-		(pin "1"
-			(uuid "8630c7f4-c25b-48d1-b115-b1d900af5c77")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
-					(reference "FL2")
 					(unit 1)
 				)
 			)
@@ -6097,6 +5650,88 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
 					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 185.42 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f557d2a7-32ac-496e-87cb-c987888cc186")
+		(property "Reference" "C136"
+			(at 187.96 81.2799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 187.96 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 185.42 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 185.42 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "548b33d4-b66f-4cf5-8495-2772bb54d806")
+		)
+		(pin "2"
+			(uuid "6eacb0e2-3334-45c8-ba02-9f8ffb4ae362")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/4205ee5f-609c-490d-ab87-ba760271a42d"
+					(reference "C136")
 					(unit 1)
 				)
 			)
