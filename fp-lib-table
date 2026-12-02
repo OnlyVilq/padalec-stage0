@@ -6,4 +6,6 @@
 	(lib (name "tssop_24_tesas") (type "KiCad") (uri "${KIPRJMOD}/Libs/tssop_24_tesas.pretty") (options "") (descr ""))
 	(lib (name "TPS56637") (type "KiCad") (uri "${KIPRJMOD}/TPS56637.pretty") (options "") (descr ""))
 	(lib (name "LDL1117") (type "KiCad") (uri "${KIPRJMOD}/LDL1117.pretty") (options "") (descr ""))
+	(lib (name "bel-0826") (type "KiCad") (uri "${KIPRJMOD}/bel-0826.pretty") (options "") (descr ""))
+	(lib (name "bel- L829-1J1T-43") (type "KiCad") (uri "${KIPRJMOD}/bel- L829-1J1T-43.pretty") (options "") (descr ""))
 )
