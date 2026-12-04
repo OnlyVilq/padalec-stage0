@@ -1869,15 +1869,6 @@
 		(uuid "fe41294b-6f2e-493c-ac26-506b5d8cea67")
 	)
 	(bus_entry
-		(at 115.57 120.65)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06779922-05b0-4d0e-848e-fafd462b1a5d")
-	)
-	(bus_entry
 		(at 132.08 52.07)
 		(size 2.54 -2.54)
 		(stroke
@@ -1887,13 +1878,13 @@
 		(uuid "1e627f5c-ec53-4de3-a112-bbc59d3732b8")
 	)
 	(bus_entry
-		(at 115.57 118.11)
+		(at 115.57 120.65)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2cd90b12-5709-41fa-a5e2-b08bdf8010ff")
+		(uuid "2c5f4311-b89d-4dff-9d8a-cc3e7bb62177")
 	)
 	(bus_entry
 		(at 132.08 57.15)
@@ -1921,6 +1912,15 @@
 			(type default)
 		)
 		(uuid "8d282404-4383-4773-ad5b-67fac72d04c6")
+	)
+	(bus_entry
+		(at 115.57 118.11)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9671a322-e815-4e1d-8041-1435f4d630b1")
 	)
 	(bus_entry
 		(at 132.08 39.37)
@@ -1981,6 +1981,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 115.57) (xy 181.61 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "226cf2b0-e09d-4ae2-aa64-e2860ae80fdd")
+	)
+	(wire
+		(pts
 			(xy 234.95 69.85) (xy 234.95 72.39)
 		)
 		(stroke
@@ -1988,6 +1998,16 @@
 			(type default)
 		)
 		(uuid "2441cea1-5957-4a62-8fe2-628e370e9b85")
+	)
+	(wire
+		(pts
+			(xy 118.11 118.11) (xy 181.61 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49255c0e-cb61-423e-bd18-74e15665b17c")
 	)
 	(wire
 		(pts
@@ -2121,16 +2141,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 118.11) (xy 181.61 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f732496e-9260-45b0-98c9-93ad96a4a628")
-	)
-	(wire
-		(pts
 			(xy 134.62 36.83) (xy 181.61 36.83)
 		)
 		(stroke
@@ -2159,16 +2169,6 @@
 		)
 		(uuid "fcc9b83f-5047-45dd-a99f-a29dbc60dfc4")
 	)
-	(wire
-		(pts
-			(xy 118.11 115.57) (xy 181.61 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fead3ef0-be8e-428d-9809-94dca71bbcb1")
-	)
 	(label "PERST#"
 		(at 142.24 36.83 0)
 		(effects
@@ -2179,15 +2179,15 @@
 		)
 		(uuid "077ac496-82b8-46ac-82df-6f06b5ae2bdd")
 	)
-	(label "TXN"
-		(at 142.24 46.99 0)
+	(label "REFCLK_P"
+		(at 132.08 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "12815498-6198-45e6-a15e-afdf7cd9370f")
+		(uuid "0eb26827-9b23-4070-b945-1b698539568f")
 	)
 	(label "WAKE#"
 		(at 142.24 41.91 0)
@@ -2209,17 +2209,7 @@
 		)
 		(uuid "3411dd02-2880-479d-a675-57ebc0fb7ae2")
 	)
-	(label "PCIE_A_P"
-		(at 142.24 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "59715fea-d1e3-4ab0-8949-a20a3c9667e4")
-	)
-	(label "RXN"
+	(label "RXP"
 		(at 142.24 52.07 0)
 		(effects
 			(font
@@ -2227,17 +2217,37 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7378ce6e-7d97-4d85-9895-5f7a9f2866a0")
+		(uuid "3598e7e2-f963-4600-af26-0aa552614a90")
 	)
-	(label "PCIE_A_N"
-		(at 142.24 118.11 0)
+	(label "REFCLK_N"
+		(at 132.08 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "35c0959a-fe3d-48ea-b4e2-645115fb8238")
+	)
+	(label "TXN"
+		(at 142.24 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "ad13a29c-8e4a-4c5d-86e7-b4ffa894cbf2")
+		(uuid "6990f62b-7ff0-47c8-90e6-f8b0cfcad55f")
+	)
+	(label "RXN"
+		(at 142.2936 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92e88a32-61ec-4809-a2ad-25453db254d7")
 	)
 	(label "3v3"
 		(at 234.95 69.85 0)
@@ -2249,6 +2259,16 @@
 		)
 		(uuid "b10289c0-9fd7-43c9-a594-27710a2678f3")
 	)
+	(label "TXP"
+		(at 142.24 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dcf6e298-1d2a-42f5-83ae-a5d7e0d5c58b")
+	)
 	(label "{REFCLK}"
 		(at 92.71 26.67 0)
 		(effects
@@ -2259,16 +2279,6 @@
 		)
 		(uuid "eaed2ca8-dbea-4975-abf2-e1416d671f31")
 	)
-	(label "TXP"
-		(at 142.24 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "faf957aa-5e47-4845-aa3e-b1277b340835")
-	)
 	(label "{PCIE}"
 		(at 116.84 17.78 0)
 		(effects
@@ -2278,16 +2288,6 @@
 			(justify left bottom)
 		)
 		(uuid "fc300469-7890-4076-83b7-b50767c15318")
-	)
-	(label "RXP"
-		(at 142.24 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fe03db61-625f-44ac-8c76-ee458e36e2d4")
 	)
 	(hierarchical_label "3v3"
 		(shape input)
@@ -2453,7 +2453,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "m2:AMPHENOL_MDT420M03001"
+		(property "Footprint" "m2:AMPHENOL_MDT420M03001-hole"
 			(at 207.01 53.34 0)
 			(hide yes)
 			(show_name no)

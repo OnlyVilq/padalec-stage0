@@ -9,4 +9,5 @@
 	(lib (name "bel-0826") (type "KiCad") (uri "${KIPRJMOD}/bel-0826.pretty") (options "") (descr ""))
 	(lib (name "bel- L829-1J1T-43") (type "KiCad") (uri "${KIPRJMOD}/bel- L829-1J1T-43.pretty") (options "") (descr ""))
 	(lib (name "USB2534-1080AEN") (type "KiCad") (uri "${KIPRJMOD}/USB2534-1080AEN.pretty") (options "") (descr ""))
+	(lib (name "m2") (type "KiCad") (uri "${KIPRJMOD}/Libs/m2/m2.pretty") (options "") (descr ""))
 )

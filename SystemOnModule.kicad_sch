@@ -18069,16 +18069,6 @@
 		)
 		(uuid "0b6c974d-36fd-47be-aa7f-1ba1e932d9e4")
 	)
-	(label "PortA.TXP"
-		(at 370.84 346.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0b75eb92-92c1-48fa-887d-e5c09c48f787")
-	)
 	(label "USB20_host_1.D_N"
 		(at 817.88 341.63 0)
 		(effects
@@ -18128,6 +18118,16 @@
 			(justify left bottom)
 		)
 		(uuid "11805f21-b501-4a33-a116-c49c57fceb2d")
+	)
+	(label "PortA.TXN"
+		(at 370.84 346.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15623c6a-132b-4e4d-b051-7e9a66f60fe1")
 	)
 	(label "expander.~{INT}"
 		(at 386.08 105.41 180)
@@ -18449,16 +18449,6 @@
 		)
 		(uuid "3875be03-74a2-4bb2-b8e6-66b3399d8b1c")
 	)
-	(label "PortA.TXN"
-		(at 370.84 349.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3a03112b-5988-47d4-ab87-639d2d57e727")
-	)
 	(label "expander.SDA"
 		(at 297.18 100.33 180)
 		(effects
@@ -18639,6 +18629,16 @@
 		)
 		(uuid "5b50a9fa-1ba0-4b38-a538-d440c7aeddd7")
 	)
+	(label "PortB.RXN"
+		(at 370.84 331.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b749475-d4d5-480c-b62b-6aec64e753db")
+	)
 	(label "PCIE30_PORT0_REFCLK_IN_N"
 		(at 341.63 341.63 0)
 		(effects
@@ -18648,16 +18648,6 @@
 			(justify left bottom)
 		)
 		(uuid "5cf84138-19ff-489d-b026-8a1a6b73dbbc")
-	)
-	(label "PortB.RXP"
-		(at 370.84 331.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5dace4af-1ec4-472a-8a4b-7c80fcbd05ce")
 	)
 	(label "eDP{DP}"
 		(at 726.44 359.41 180)
@@ -18749,6 +18739,16 @@
 		)
 		(uuid "66fa83ae-fbc9-4759-b451-0229a90f2d55")
 	)
+	(label "PortA.RXP"
+		(at 370.84 326.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "671be703-1a6f-4e8e-95c8-589689dc194b")
+	)
 	(label "TYPEC0_SSTX1N"
 		(at 759.46 120.65 180)
 		(effects
@@ -18789,6 +18789,16 @@
 		)
 		(uuid "6de522b2-e15a-4b4a-a96e-0b6dc6765531")
 	)
+	(label "PortB.RXP"
+		(at 370.84 334.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6dea60e1-9663-408f-8d81-50170d197960")
+	)
 	(label "SD_0{SD}"
 		(at 826.77 454.66 0)
 		(effects
@@ -18809,6 +18819,16 @@
 		)
 		(uuid "71cd4e60-c060-48f4-95c3-c4e8b4cdcb17")
 	)
+	(label "PortA.RXN"
+		(at 370.84 323.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72b60409-1bb0-4e41-979d-92ec73c27b84")
+	)
 	(label "PortC.RXP"
 		(at 370.84 361.95 0)
 		(effects
@@ -18828,16 +18848,6 @@
 			(justify left bottom)
 		)
 		(uuid "7657f82f-1215-4c2e-9751-94dcbcc7e467")
-	)
-	(label "Port_0.REFCLK_N"
-		(at 370.84 341.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7789f37a-7a3d-4f7c-b107-f4f6ad340633")
 	)
 	(label "USBC_host_0.SSTX_P"
 		(at 740.41 118.11 180)
@@ -18888,16 +18898,6 @@
 			(justify right bottom)
 		)
 		(uuid "7c39675e-0065-4880-89a4-6d046f2619fb")
-	)
-	(label "PortB.RXN"
-		(at 370.84 334.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7e009e3d-22ff-4421-8a50-eba76fcb7dfa")
 	)
 	(label "USB3_host_1.D_P"
 		(at 817.88 156.21 0)
@@ -19018,16 +19018,6 @@
 			(justify right bottom)
 		)
 		(uuid "8a4e9e2a-f4b3-42b1-9c1e-21f133e6a072")
-	)
-	(label "PortA.RXP"
-		(at 370.84 323.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8aeaee45-46f2-4dc6-b2ec-822c45cf61e1")
 	)
 	(label "PCIE30_PORT1_RX3N"
 		(at 341.63 372.11 0)
@@ -19429,16 +19419,6 @@
 		)
 		(uuid "bba37902-8d11-4d11-847d-b6fcdf9476f4")
 	)
-	(label "PortA.RXN"
-		(at 370.84 326.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bbc68b4d-400e-48ae-9c26-e5bd62ef58a0")
-	)
 	(label "eDP.TX1_P"
 		(at 744.22 369.57 0)
 		(effects
@@ -19579,6 +19559,16 @@
 		)
 		(uuid "d38ddd0c-563e-4c4c-a697-78db16adfbf4")
 	)
+	(label "PortA.TXP"
+		(at 370.84 349.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3f3f702-d7c6-46f3-9c5c-95b98aa23c04")
+	)
 	(label "USB3_host_1.SSTX_N"
 		(at 739.14 151.13 180)
 		(effects
@@ -19618,6 +19608,16 @@
 			(justify left bottom)
 		)
 		(uuid "d788b4ff-7bbc-4a4c-b384-106c08c278d0")
+	)
+	(label "Port_0.REFCLK_P"
+		(at 370.84 341.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7d94554-b90d-4631-9cad-648211add9a1")
 	)
 	(label "expander.SCL"
 		(at 355.6 100.33 0)
@@ -19678,6 +19678,16 @@
 			(justify left bottom)
 		)
 		(uuid "df36300f-0af2-4fee-a95e-3260b46cf007")
+	)
+	(label "Port_0.REFCLK_N"
+		(at 370.84 339.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df72d814-0f84-44f1-a62d-15b9a0c692f8")
 	)
 	(label "{audio}"
 		(at 819.15 27.94 0)
@@ -19758,16 +19768,6 @@
 			(justify right bottom)
 		)
 		(uuid "e9882b8d-4a00-4a3c-8b45-2d2c68bcf024")
-	)
-	(label "Port_0.REFCLK_P"
-		(at 370.84 339.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ea844bba-0a97-47d5-9247-5bf552132d75")
 	)
 	(label "USB3_host_1.SSRX_P"
 		(at 739.14 156.21 180)
