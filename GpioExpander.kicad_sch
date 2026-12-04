@@ -1098,6 +1098,12 @@
 		(uuid "cddc6164-9f6f-491f-b816-3c52df354eb0")
 	)
 	(junction
+		(at 85.09 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "061998c7-0824-43bb-8a9f-8c517f465afa")
+	)
+	(junction
 		(at 74.93 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1120,6 +1126,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2932ce2d-a872-4903-bc6f-003dd5d80260")
+	)
+	(junction
+		(at 74.93 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d637b1a-f892-4c74-877b-832c456b0463")
 	)
 	(junction
 		(at 41.91 78.74)
@@ -1393,6 +1405,16 @@
 		)
 		(uuid "14575fc8-7f36-44d1-8882-b472d684acd5")
 	)
+	(wire
+		(pts
+			(xy 121.92 170.18) (xy 121.92 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1540e0e2-89f8-49d1-acbd-ac5b486b82d4")
+	)
 	(bus
 		(pts
 			(xy 236.22 38.1) (xy 238.76 35.56)
@@ -1422,6 +1444,16 @@
 			(type default)
 		)
 		(uuid "18670cc5-642b-4fa5-85e8-80181bee4bf7")
+	)
+	(wire
+		(pts
+			(xy 85.09 121.92) (xy 85.09 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18f56b5b-e024-4194-a377-f918247370ca")
 	)
 	(wire
 		(pts
@@ -1463,6 +1495,16 @@
 		)
 		(uuid "215163a6-f731-46c1-b520-99e2da7f5efe")
 	)
+	(wire
+		(pts
+			(xy 74.93 114.3) (xy 72.39 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21f93bb4-281f-45d5-acbd-57d2e163f988")
+	)
 	(bus
 		(pts
 			(xy 16.51 40.64) (xy 13.97 38.1)
@@ -1472,6 +1514,16 @@
 			(type default)
 		)
 		(uuid "227b303d-40b9-48ce-b395-abdaae20fdad")
+	)
+	(wire
+		(pts
+			(xy 106.68 165.1) (xy 106.68 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2502c731-fef0-42f4-b734-f2ec98b3a3b0")
 	)
 	(bus
 		(pts
@@ -1575,7 +1627,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 114.3) (xy 133.35 114.3)
+			(xy 137.16 124.46) (xy 134.62 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1592,6 +1644,16 @@
 			(type default)
 		)
 		(uuid "3fc99612-a7a6-45fe-bac3-10254d5925cc")
+	)
+	(wire
+		(pts
+			(xy 74.93 114.3) (xy 74.93 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42ab1be7-2acc-4218-ab00-74f6e69831d7")
 	)
 	(wire
 		(pts
@@ -1665,6 +1727,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 165.1) (xy 106.68 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61536006-89ec-4b66-be3b-4cb33f5d8c83")
+	)
+	(wire
+		(pts
 			(xy 222.25 73.66) (xy 233.68 73.66)
 		)
 		(stroke
@@ -1705,7 +1777,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 121.92) (xy 135.89 121.92)
+			(xy 134.62 132.08) (xy 137.16 132.08)
 		)
 		(stroke
 			(width 0)
@@ -1745,6 +1817,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 127) (xy 109.22 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71d0ffed-35fb-45b9-b84a-76553b5fc2a0")
+	)
+	(wire
+		(pts
 			(xy 41.91 68.58) (xy 41.91 71.12)
 		)
 		(stroke
@@ -1765,6 +1847,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 162.56) (xy 106.68 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76923751-0356-4d0a-b180-26e09c951e3b")
+	)
+	(wire
+		(pts
 			(xy 217.17 148.59) (xy 233.68 148.59)
 		)
 		(stroke
@@ -1772,6 +1864,16 @@
 			(type default)
 		)
 		(uuid "77791b21-8378-4fd1-9c28-cac5a2e2d606")
+	)
+	(wire
+		(pts
+			(xy 121.92 119.38) (xy 121.92 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "778cf315-e9a1-4bcc-8895-78a33d8dad88")
 	)
 	(wire
 		(pts
@@ -1795,6 +1897,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 160.02) (xy 106.68 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f563545-e162-47c1-bc7c-3da1d199abb2")
+	)
+	(wire
+		(pts
 			(xy 134.62 40.64) (xy 153.67 40.64)
 		)
 		(stroke
@@ -1815,7 +1927,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 116.84) (xy 133.35 116.84)
+			(xy 137.16 127) (xy 134.62 127)
 		)
 		(stroke
 			(width 0)
@@ -1872,6 +1984,16 @@
 			(type default)
 		)
 		(uuid "98e5892b-59d7-4f4d-b43e-df682799d2ac")
+	)
+	(wire
+		(pts
+			(xy 85.09 114.3) (xy 121.92 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98f4506b-252c-4743-82d6-d1f95546965d")
 	)
 	(wire
 		(pts
@@ -1995,6 +2117,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 124.46) (xy 109.22 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c337d3dc-ea56-4e2d-b9e1-ddb5e0d53b72")
+	)
+	(wire
+		(pts
 			(xy 74.93 38.1) (xy 74.93 40.64)
 		)
 		(stroke
@@ -2002,6 +2134,46 @@
 			(type default)
 		)
 		(uuid "c44abcbe-442d-47f6-a94e-57c1e8cfb1e0")
+	)
+	(wire
+		(pts
+			(xy 72.39 111.76) (xy 72.39 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c71bb15c-f4f1-4c8c-a116-947d830534b4")
+	)
+	(wire
+		(pts
+			(xy 74.93 121.92) (xy 74.93 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c91a73ed-fdfd-4155-b3f6-97bbf1ee5b30")
+	)
+	(wire
+		(pts
+			(xy 85.09 114.3) (xy 74.93 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbce0f37-3f0d-48a5-8807-fe244543c358")
+	)
+	(wire
+		(pts
+			(xy 85.09 114.3) (xy 85.09 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1322e2c-087f-4110-bf1c-be1dcd78d8b3")
 	)
 	(wire
 		(pts
@@ -2035,7 +2207,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 119.38) (xy 133.35 119.38)
+			(xy 137.16 129.54) (xy 134.62 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2063,6 +2235,16 @@
 		)
 		(uuid "e4ddcf6f-af70-483e-a5cb-dc6075f35a4e")
 	)
+	(wire
+		(pts
+			(xy 106.68 142.24) (xy 109.22 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6b8ac33-cb10-46b2-bfd2-7f43a21124a7")
+	)
 	(bus
 		(pts
 			(xy 238.76 68.58) (xy 254 68.58)
@@ -2072,6 +2254,16 @@
 			(type default)
 		)
 		(uuid "e9195fab-708a-446c-91c3-75691fd191d9")
+	)
+	(wire
+		(pts
+			(xy 106.68 147.32) (xy 109.22 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb327bed-d260-4d83-98f9-aa33139e4815")
 	)
 	(wire
 		(pts
@@ -2173,6 +2365,16 @@
 		)
 		(uuid "0429fcfd-dd06-4e5f-91eb-4eb726483867")
 	)
+	(label "~{INT}"
+		(at 106.68 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a45e9e5-b775-44aa-8986-fa6129d46017")
+	)
 	(label "PCIEP.pGood_D"
 		(at 139.7 81.28 0)
 		(effects
@@ -2224,7 +2426,7 @@
 		(uuid "1b39b72c-76e0-4af2-8258-3ed037bdfa65")
 	)
 	(label "PCIe.~{Disable2}"
-		(at 135.89 116.84 0)
+		(at 137.16 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2333,6 +2535,16 @@
 		)
 		(uuid "4b9e9d87-422d-482a-ad96-61f3648ef01a")
 	)
+	(label "~{RESET}"
+		(at 106.68 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "50cdeef0-87d6-4414-a757-fc51a4e225b7")
+	)
 	(label "PCIEP{PCIE_Power}"
 		(at 254 110.49 180)
 		(effects
@@ -2393,6 +2605,16 @@
 		)
 		(uuid "644bdc4b-ea1f-42f9-a203-231764c67ef2")
 	)
+	(label "SDA"
+		(at 106.68 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "65a0a406-3f71-4e60-85e7-9d3f9f1ad40b")
+	)
 	(label "PCIe.~{Disable3}"
 		(at 220.98 45.72 0)
 		(effects
@@ -2424,7 +2646,7 @@
 		(uuid "76323600-f6e5-4600-83c6-2e297931cd6d")
 	)
 	(label "PCIe.~{Disable1}"
-		(at 135.89 114.3 0)
+		(at 137.16 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2444,7 +2666,7 @@
 		(uuid "789fcba5-1e13-4416-9da7-e6685dc4e9ef")
 	)
 	(label "PCIe.~{Disable3}"
-		(at 135.89 119.38 0)
+		(at 137.16 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2484,7 +2706,7 @@
 		(uuid "9b8711e2-869e-4841-b46d-2a0eefb2cf1a")
 	)
 	(label "PCIe.~{Disable4}"
-		(at 135.89 121.92 0)
+		(at 137.16 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2522,6 +2744,16 @@
 			(justify right bottom)
 		)
 		(uuid "af9a370a-21b6-45a8-8feb-012ddd84ce55")
+	)
+	(label "SCL"
+		(at 106.68 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "be47bc5c-9ce9-488e-8f04-4745726d67ec")
 	)
 	(label "expander.SCL"
 		(at 20.32 60.96 0)
@@ -2782,6 +3014,322 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
 					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11433c59-7529-48f6-917e-b37bedb535f2")
+		(property "Reference" "#PWR0224"
+			(at 74.93 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "041e18f8-dd54-4d55-aabc-5f16662e6d57")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
+					(reference "#PWR0224")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 106.68 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "12c2e716-0b1a-4f01-a86a-3292c6c33950")
+		(property "Reference" "#PWR0226"
+			(at 106.68 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 106.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53af1fc2-256a-4e56-9d47-e4e032bc0ccc")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
+					(reference "#PWR0226")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 85.09 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "222d2e01-ff7b-4a11-9164-d62ffdf3580c")
+		(property "Reference" "C141"
+			(at 87.63 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 87.63 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 85.09 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 85.09 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0eb24a68-185d-46eb-9bd5-bfc5ef8547cc")
+		)
+		(pin "1"
+			(uuid "1b2787ce-1ed5-46ca-820b-41b5cdbafb9c")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
+					(reference "C141")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 106.68 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "339595f6-5034-4275-858e-f8d3bf6279e6")
+		(property "Reference" "#PWR0228"
+			(at 106.68 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 106.68 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 106.68 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f47592e-bff0-4c64-922e-1bd2c27862fb")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
+					(reference "#PWR0228")
 					(unit 1)
 				)
 			)
@@ -3185,6 +3733,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 74.93 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "70fe724f-f222-4c8d-b3a8-72e3de5d8725")
+		(property "Reference" "C140"
+			(at 77.47 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 77.47 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 74.93 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 74.93 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c6af8362-37f2-4a63-8653-a8e118575fe8")
+		)
+		(pin "1"
+			(uuid "e71689f7-d44b-4a4f-b3f2-b8c8450a6534")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
+					(reference "C140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 106.68 91.44 0)
 		(unit 1)
@@ -3419,6 +4049,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 72.39 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ef377d5-626f-42d5-bde9-984d43afc9af")
+		(property "Reference" "#PWR0223"
+			(at 72.39 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 72.39 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 72.39 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84c3b74d-4853-4d84-a04e-2db00a3105ea")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
+					(reference "#PWR0223")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 41.91 91.44 0)
 		(unit 1)
@@ -3494,6 +4202,84 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
 					(reference "R162")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1efcd19-6455-4185-bc05-0881955a0d0f")
+		(property "Reference" "#PWR0225"
+			(at 85.09 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 85.09 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba98283f-c59b-4b96-9a2b-bb51b79d7874")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
+					(reference "#PWR0225")
 					(unit 1)
 				)
 			)
@@ -3742,7 +4528,7 @@
 	)
 	(symbol
 		(lib_id "Interface_Expansion:PCA9539xD")
-		(at 120.65 134.62 0)
+		(at 121.92 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3753,7 +4539,7 @@
 		(fields_autoplaced yes)
 		(uuid "bc6bfe50-80d7-4517-b58a-34fecebe5d34")
 		(property "Reference" "U29"
-			(at 122.7933 106.68 0)
+			(at 124.0633 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3764,7 +4550,7 @@
 			)
 		)
 		(property "Value" "PCA9539xD"
-			(at 122.7933 109.22 0)
+			(at 124.0633 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3775,7 +4561,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm"
-			(at 144.78 160.02 0)
+			(at 146.05 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3786,7 +4572,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PCA9539_PCA9539R.pdf"
-			(at 120.65 134.62 0)
+			(at 121.92 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3797,7 +4583,7 @@
 			)
 		)
 		(property "Description" "16-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, SOIC-24"
-			(at 120.65 134.62 0)
+			(at 121.92 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4190,6 +4976,84 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
 					(reference "U30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "facfef2a-0caa-4a31-9d88-d315ff95eaf2")
+		(property "Reference" "#PWR0227"
+			(at 121.92 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12d2d117-b951-4338-b4e9-ccf6e63cc278")
+		)
+		(instances
+			(project "padalec"
+				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fc7670ba-0269-449c-8202-a415c223edbc"
+					(reference "#PWR0227")
 					(unit 1)
 				)
 			)
