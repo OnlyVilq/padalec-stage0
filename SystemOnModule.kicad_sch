@@ -14109,6 +14109,15 @@
 		(uuid "6edd444f-4f0b-4c85-8a7a-5da9d6da10ff")
 	)
 	(bus_entry
+		(at 838.2 341.63)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "706236ee-5b26-469d-9236-3913bcccdb53")
+	)
+	(bus_entry
 		(at 716.28 120.65)
 		(size 2.54 -2.54)
 		(stroke
@@ -14208,6 +14217,15 @@
 		(uuid "8fb4c78c-e2c6-437c-8a0e-19281e1a2c7b")
 	)
 	(bus_entry
+		(at 838.2 344.17)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fd94bea-0433-4043-9e16-159d4c95870e")
+	)
+	(bus_entry
 		(at 716.28 153.67)
 		(size 2.54 -2.54)
 		(stroke
@@ -14260,15 +14278,6 @@
 			(type default)
 		)
 		(uuid "9d14a9b2-bc0b-478b-9071-37ad83a06e19")
-	)
-	(bus_entry
-		(at 838.2 344.17)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9da18ad4-2f66-40d6-871a-ceb2d9d9bde1")
 	)
 	(bus_entry
 		(at 815.34 387.35)
@@ -14431,15 +14440,6 @@
 			(type default)
 		)
 		(uuid "d6a4387b-371a-4d65-94b3-b56168c99e74")
-	)
-	(bus_entry
-		(at 838.2 341.63)
-		(size -2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc8e118e-df78-497f-992c-11c987dbecd3")
 	)
 	(bus_entry
 		(at 444.5 341.63)
@@ -14868,16 +14868,6 @@
 			(type default)
 		)
 		(uuid "16d361e4-4ff1-4f6c-bc03-fe030306b704")
-	)
-	(wire
-		(pts
-			(xy 784.86 339.09) (xy 835.66 339.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16f9589e-6af0-4b79-b36e-bfd6fbbf1644")
 	)
 	(wire
 		(pts
@@ -15628,6 +15618,16 @@
 			(type default)
 		)
 		(uuid "4b119ee1-cf7e-4a3e-90c5-4630353882c4")
+	)
+	(wire
+		(pts
+			(xy 784.86 341.63) (xy 835.66 341.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b8f30fa-7823-49af-ba9b-02c805f8a1bb")
 	)
 	(bus
 		(pts
@@ -16901,16 +16901,6 @@
 	)
 	(wire
 		(pts
-			(xy 784.86 341.63) (xy 835.66 341.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3bb6427-b010-4baa-abb0-da890d5169ef")
-	)
-	(wire
-		(pts
 			(xy 784.86 39.37) (xy 796.29 39.37)
 		)
 		(stroke
@@ -17048,6 +17038,16 @@
 			(type default)
 		)
 		(uuid "bce6ec01-7814-4788-9d09-59e2c587f37a")
+	)
+	(wire
+		(pts
+			(xy 784.86 339.09) (xy 835.66 339.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd0c1e63-ad17-43b5-9dc7-bb96859fef1c")
 	)
 	(wire
 		(pts
@@ -18069,15 +18069,15 @@
 		)
 		(uuid "0b6c974d-36fd-47be-aa7f-1ba1e932d9e4")
 	)
-	(label "USB20_host_1.D_N"
-		(at 817.88 341.63 0)
+	(label "USB3_host_0{USB}"
+		(at 862.33 336.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "0cef70e6-18be-4cf1-b9be-1d75210adb5b")
+		(uuid "0da1c510-0ca9-4488-9b83-be33fb430cb5")
 	)
 	(label "SD_0.D3"
 		(at 792.48 387.35 0)
@@ -18478,16 +18478,6 @@
 			(justify left bottom)
 		)
 		(uuid "434b5109-b52f-4aac-b067-1cd2a5c92c64")
-	)
-	(label "USB20_host_1.D_P"
-		(at 817.88 339.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4492c1fc-a9fe-4edf-a9f8-94071e3babe0")
 	)
 	(label "PortA{PCIE}"
 		(at 453.39 309.88 0)
@@ -19549,6 +19539,16 @@
 		)
 		(uuid "d073edae-290f-4130-904f-4fc2e084b011")
 	)
+	(label "USB3_host_0.D_P"
+		(at 819.15 339.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0fd19b0-659c-4eb0-98da-5f596ceb7cc5")
+	)
 	(label "TYPEC0_SBU2_OUT"
 		(at 797.56 326.39 0)
 		(effects
@@ -19749,16 +19749,6 @@
 		)
 		(uuid "e857357c-4c81-4e80-a8e3-25ac25b18e31")
 	)
-	(label "USB20_host_1{USB}"
-		(at 844.55 336.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e92ca7e0-e5bd-4065-b536-118ea0f967eb")
-	)
 	(label "Charger.SCL"
 		(at 270.51 95.25 180)
 		(effects
@@ -19788,6 +19778,16 @@
 			(justify left bottom)
 		)
 		(uuid "edc34bf5-cfd6-41be-9a9d-c8e486f92ec9")
+	)
+	(label "USB3_host_0.D_N"
+		(at 819.15 341.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eebf216a-a77d-44bf-b054-1350a3b3e754")
 	)
 	(label "USBC_host_0.D_N"
 		(at 817.88 151.13 0)
@@ -20168,17 +20168,6 @@
 			(justify left)
 		)
 		(uuid "f56f9c2d-87d8-4075-a275-da694d9b48ac")
-	)
-	(hierarchical_label "USB20_host1"
-		(shape bidirectional)
-		(at 864.87 336.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fdef83c9-d16d-4827-aba5-ad6eb2a32228")
 	)
 	(symbol
 		(lib_id "library:CM3588")

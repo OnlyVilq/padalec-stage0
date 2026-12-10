@@ -870,380 +870,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Filter:Choke_Schaffner_RN102-0.3-02-22M"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "FL"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Choke_Schaffner_RN102-0.3-02-22M"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "common-mode common mode choke powerline power line filter"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke*Schaffner*RN102*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Choke_Schaffner_RN102-0.3-02-22M_1_1"
-				(circle
-					(center -3.048 1.524)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center -3.048 -1.27)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.032) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0.508) (xy 2.54 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.032) (xy -2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 2.032)
-					(mid -2.032 1.5262)
-					(end -2.54 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.54 -2.032)
-					(mid -2.032 -1.5262)
-					(end -1.524 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.508 2.032)
-					(mid -1.016 1.5262)
-					(end -1.524 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 -2.032)
-					(mid -1.016 -1.5262)
-					(end -0.508 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.508 2.032)
-					(mid 0 1.5262)
-					(end -0.508 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.508 -2.032)
-					(mid 0 -1.5262)
-					(end 0.508 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 2.032)
-					(mid 1.016 1.5262)
-					(end 0.508 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.508 -2.032)
-					(mid 1.016 -1.5262)
-					(end 1.524 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.54 2.032)
-					(mid 2.032 1.5262)
-					(end 1.524 2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.524 -2.032)
-					(mid 2.032 -1.5262)
-					(end 2.54 -2.032)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.508) (xy -2.54 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.032) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Power_Protection:TPD6E05U06RVZ"
 			(pin_names
 				(offset 0)
@@ -3036,6 +2662,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 64.77) (xy 72.39 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "174a7b30-0b48-42bf-875f-41c08221f6a4")
+	)
+	(wire
+		(pts
 			(xy 133.35 43.18) (xy 133.35 41.91)
 		)
 		(stroke
@@ -3043,6 +2679,16 @@
 			(type default)
 		)
 		(uuid "209ffb89-4b33-4171-bcde-7f3f9b7f9baf")
+	)
+	(wire
+		(pts
+			(xy 59.69 59.69) (xy 72.39 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34faa226-27c9-4ec3-8a6d-33623cea8711")
 	)
 	(bus
 		(pts
@@ -3083,16 +2729,6 @@
 			(type default)
 		)
 		(uuid "529b5e90-3603-406e-9712-f02d1927a234")
-	)
-	(wire
-		(pts
-			(xy 59.69 39.37) (xy 72.39 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "563e8b88-e162-4ec1-9e04-cd04c330131b")
 	)
 	(wire
 		(pts
@@ -3176,16 +2812,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 44.45) (xy 72.39 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98e28bef-18bb-40dc-bbce-49e3f9df9d30")
-	)
-	(wire
-		(pts
 			(xy 82.55 77.47) (xy 82.55 74.93)
 		)
 		(stroke
@@ -3196,6 +2822,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 49.53) (xy 72.39 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a9439e-0d22-46c1-9346-bf6c4cd7bf9d")
+	)
+	(wire
+		(pts
 			(xy 149.86 68.58) (xy 149.86 71.12)
 		)
 		(stroke
@@ -3203,16 +2839,6 @@
 			(type default)
 		)
 		(uuid "ae8b322a-882b-4313-b3e6-4f322c73684b")
-	)
-	(wire
-		(pts
-			(xy 59.69 59.69) (xy 72.39 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b98a9c40-0974-440e-abfa-4218384a077e")
 	)
 	(wire
 		(pts
@@ -3266,16 +2892,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 49.53) (xy 72.39 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5b399d1-a4d9-4366-b565-ec3d61f995af")
-	)
-	(wire
-		(pts
 			(xy 132.08 53.34) (xy 134.62 53.34)
 		)
 		(stroke
@@ -3283,26 +2899,6 @@
 			(type default)
 		)
 		(uuid "e5a76114-454f-4e52-b436-d4236d198e46")
-	)
-	(wire
-		(pts
-			(xy 59.69 64.77) (xy 72.39 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e71100d1-bf88-49bf-8a8c-8657844309f1")
-	)
-	(wire
-		(pts
-			(xy 59.69 54.61) (xy 72.39 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8031af7-1e8b-44ad-ac58-cbf0eb23a11b")
 	)
 	(wire
 		(pts
@@ -3326,6 +2922,26 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 54.61) (xy 72.39 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f93a6f4a-e7ed-4240-ace0-65bda72811a1")
+	)
+	(wire
+		(pts
+			(xy 59.69 39.37) (xy 72.39 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa88f0ef-d992-4d0b-b49c-62b6cab1fe67")
+	)
+	(wire
+		(pts
 			(xy 129.54 46.99) (xy 133.35 46.99)
 		)
 		(stroke
@@ -3334,15 +2950,35 @@
 		)
 		(uuid "faeae8af-5c27-4ed1-a673-e8e69e39b2cc")
 	)
-	(label "SSTX_P"
-		(at 62.23 64.77 0)
+	(wire
+		(pts
+			(xy 59.69 44.45) (xy 72.39 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd484b84-bcdc-45d3-8c3f-7a6714ef6022")
+	)
+	(label "SSTX_N"
+		(at 92.71 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "006c6951-1caf-417d-a2e8-cb4049d3cc84")
+		(uuid "1bbe859f-e344-4ef6-a191-8ec919527ce5")
+	)
+	(label "D_N"
+		(at 92.71 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f2cec77-8239-4b65-8cb9-f43745a04efa")
 	)
 	(label "SSRX_P"
 		(at 132.08 53.34 180)
@@ -3353,16 +2989,6 @@
 			(justify right bottom)
 		)
 		(uuid "3f409da7-c3ec-411e-a37c-277a9d2dc048")
-	)
-	(label "SSRX_N"
-		(at 62.23 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "47b07961-580f-480b-9b97-d8972016328e")
 	)
 	(label "D_P"
 		(at 129.54 46.99 180)
@@ -3394,27 +3020,27 @@
 		)
 		(uuid "50f04d15-3a12-45e9-8e50-d0dc059406b0")
 	)
-	(label "SSTX_N"
-		(at 62.23 59.69 0)
+	(label "SSRX_N"
+		(at 92.71 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6c8dd29c-caea-400c-a070-418f20232a7b")
-	)
-	(label "SSRX_P"
-		(at 62.23 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6dc9fae8-be9b-4fac-9540-b6ee0242a22c")
+		(uuid "6bb5230f-0da8-4ca9-a795-93767f608404")
 	)
 	(label "D_P"
+		(at 92.71 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c74080b-c326-4b75-b560-668a286289fd")
+	)
+	(label "D_N"
 		(at 62.23 44.45 0)
 		(effects
 			(font
@@ -3422,7 +3048,27 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "77bc0a98-03e1-4970-9566-809e33e78667")
+		(uuid "71431651-45d4-4b00-bf33-4c0e214204da")
+	)
+	(label "D_P"
+		(at 62.23 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b2aa468-39c8-4403-b792-67911c7561d4")
+	)
+	(label "SSRX_N"
+		(at 62.23 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fe84d77-4478-4c43-999d-83b190ae0ea6")
 	)
 	(label "SSRX_N"
 		(at 132.08 50.8 180)
@@ -3434,15 +3080,35 @@
 		)
 		(uuid "a18b8851-5928-4600-b2bb-5d3c5c5503c8")
 	)
-	(label "D_N"
-		(at 62.23 39.37 0)
+	(label "SSTX_P"
+		(at 62.23 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b403c8c7-6bbc-40fb-b49b-d4873e9a0dc6")
+		(uuid "be47e2bf-b0f0-4b53-907e-6cd1bcaa55fd")
+	)
+	(label "SSRX_P"
+		(at 62.23 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c2e578c3-56df-489f-bba3-b0c68ac6d6b1")
+	)
+	(label "SSTX_P"
+		(at 92.71 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3dd7b18-8070-48fb-b5ee-1a9d89b40aef")
 	)
 	(label "SSTX_P"
 		(at 132.08 60.96 180)
@@ -3464,6 +3130,16 @@
 		)
 		(uuid "d987de7d-504f-4a7d-932e-085140492416")
 	)
+	(label "SSTX_N"
+		(at 62.23 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9bc1e78-f887-4c8d-87ee-09540bf9b96b")
+	)
 	(label "VBUS"
 		(at 57.15 102.87 0)
 		(effects
@@ -3473,6 +3149,16 @@
 			(justify left bottom)
 		)
 		(uuid "e65afecb-8ed3-43a0-a39e-f40798eba265")
+	)
+	(label "SSRX_P"
+		(at 92.71 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9c52bcf-fb04-4547-a729-2a9eebf6cf3d")
 	)
 	(label "SSTX_N"
 		(at 132.08 58.42 180)
@@ -3665,96 +3351,6 @@
 				)
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/aef62ff3-c16c-41e8-9e9b-0a14739a8727/ebc56fe0-d0cf-4d9e-ac56-f2f664453d23"
 					(reference "#PWR0137")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Filter:Choke_Schaffner_RN102-0.3-02-22M")
-		(at 111.76 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "32a7d423-d243-41d3-b240-c26853954a7c")
-		(property "Reference" "FL6"
-			(at 111.379 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "DNP"
-			(at 111.379 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_THT:Choke_Schaffner_RN102-04-14.0x14.0mm"
-			(at 111.76 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.schaffner.com/products/download/product/datasheet/rn-series-common-mode-chokes-new/"
-			(at 111.76 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Common mode choke, 300mA, 300VAC, 22mH, 1.3 ohm, RN-102"
-			(at 111.76 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "d8ad82b2-f0aa-497f-8ebd-7f24aff54f86")
-		)
-		(pin "1"
-			(uuid "8e3c234e-87ee-4756-b974-20cbc8ed21d2")
-		)
-		(pin "4"
-			(uuid "b3fb9d8e-e9be-4927-98d2-fdf28c24d1ba")
-		)
-		(pin "2"
-			(uuid "fa8bd171-4cea-44b0-975e-1041cca354d8")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/aef62ff3-c16c-41e8-9e9b-0a14739a8727/e4f2b64e-3ce1-4766-9402-9e6dd512a81d"
-					(reference "FL7")
-					(unit 1)
-				)
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/aef62ff3-c16c-41e8-9e9b-0a14739a8727/ebc56fe0-d0cf-4d9e-ac56-f2f664453d23"
-					(reference "FL6")
 					(unit 1)
 				)
 			)
