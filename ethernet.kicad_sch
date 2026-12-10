@@ -3375,18 +3375,8 @@
 		)
 		(uuid "550b69f2-d447-4012-be00-d0468f3117e6")
 	)
-	(label "TD3_P"
-		(at 104.14 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5a427a84-a114-44f5-a59d-6ec7ee85391e")
-	)
 	(label "TD1_P"
-		(at 104.14 45.72 0)
+		(at 104.14 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3404,6 +3394,16 @@
 			(justify left bottom)
 		)
 		(uuid "60ad945d-1442-4282-9338-b8807c0b1419")
+	)
+	(label "TD3_N"
+		(at 104.14 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "641b35c3-c3eb-4578-baa2-54ded78b98f5")
 	)
 	(label "TRD3+"
 		(at 229.87 66.04 180)
@@ -3426,7 +3426,7 @@
 		(uuid "85ab6d54-2c0f-4194-bb27-b8e9f2795d48")
 	)
 	(label "TD1_N"
-		(at 104.14 50.8 0)
+		(at 104.14 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3495,8 +3495,18 @@
 		)
 		(uuid "b0647bd4-811d-4cf5-9e36-b5b1cbb502c5")
 	)
+	(label "TD4_N"
+		(at 104.14 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b1bab7a0-d3a1-4344-9883-627fbea7497e")
+	)
 	(label "TD2_N"
-		(at 104.14 63.5 0)
+		(at 104.14 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3525,18 +3535,8 @@
 		)
 		(uuid "bbde349f-c879-47b8-b39c-1b959c015ba9")
 	)
-	(label "TD3_N"
-		(at 104.14 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc5ddaf0-d20f-4bb3-8d19-d9f71e2839c1")
-	)
 	(label "TD2_P"
-		(at 104.14 58.42 0)
+		(at 104.14 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3574,6 +3574,16 @@
 			(justify right bottom)
 		)
 		(uuid "d828fc9f-3fa8-416a-bc61-51f0174b739d")
+	)
+	(label "TD3_P"
+		(at 104.14 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9bf328d-32a3-42b0-9334-676f1a41b896")
 	)
 	(label "TRCT4"
 		(at 240.03 78.74 180)
@@ -3615,7 +3625,7 @@
 		)
 		(uuid "f0b7b10c-8259-4d23-81c1-84cd80fd6bef")
 	)
-	(label "TD4_N"
+	(label "TD4_P"
 		(at 104.14 88.9 0)
 		(effects
 			(font
@@ -3623,7 +3633,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f558a197-da43-4572-add5-b40e6bf16fbb")
+		(uuid "f7e23c9f-c604-41be-807b-20d6acf5e63c")
 	)
 	(label "J10_15"
 		(at 207.01 147.32 0)
@@ -3634,16 +3644,6 @@
 			(justify left bottom)
 		)
 		(uuid "f8dbca4e-35b5-4771-92d4-ad9214371545")
-	)
-	(label "TD4_P"
-		(at 104.14 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f8f3dd74-3c2a-42b1-a1f3-31d5960e9e4b")
 	)
 	(label "Yled"
 		(at 104.14 109.22 0)

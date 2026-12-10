@@ -2356,7 +2356,7 @@
 		(uuid "03c2aee2-0167-412f-a791-dca49bfae7d4")
 	)
 	(label "PCIEP.3V3_A"
-		(at 142.24 63.5 0)
+		(at 142.24 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2376,7 +2376,7 @@
 		(uuid "0a45e9e5-b775-44aa-8986-fa6129d46017")
 	)
 	(label "PCIEP.pGood_D"
-		(at 139.7 81.28 0)
+		(at 139.7 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2386,7 +2386,7 @@
 		(uuid "0cc84cc6-c4a9-4293-beae-9a7d517ad8ab")
 	)
 	(label "PCIEP.3V3_B"
-		(at 142.24 66.04 0)
+		(at 142.24 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2396,7 +2396,7 @@
 		(uuid "128eccf8-a5de-4860-a6df-08013c2dc98c")
 	)
 	(label "PCIEP.3V3_D"
-		(at 142.24 71.12 0)
+		(at 142.24 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2526,7 +2526,7 @@
 		(uuid "4ad853c3-127b-447c-8567-e70a0eb10b80")
 	)
 	(label "PCIEP.3V3_C"
-		(at 142.24 68.58 0)
+		(at 142.24 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2556,7 +2556,7 @@
 		(uuid "58128efc-1e5e-4cce-b338-e989ea3d1929")
 	)
 	(label "PCIEP.pGood_C"
-		(at 139.7 78.74 0)
+		(at 139.7 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2656,7 +2656,7 @@
 		(uuid "76cf5a9e-e679-4e06-9f04-599ea1f01151")
 	)
 	(label "PCIEP.pGood_A"
-		(at 139.7 73.66 0)
+		(at 139.7 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2716,7 +2716,7 @@
 		(uuid "a26561f5-7310-4a10-8f54-4ec8f36db681")
 	)
 	(label "PCIEP.pGood_B"
-		(at 139.7 76.2 0)
+		(at 139.7 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)

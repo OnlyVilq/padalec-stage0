@@ -7057,6 +7057,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 260.35) (xy 97.79 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f42a44a-c039-4821-8f79-1b70c7d970c6")
+	)
+	(wire
+		(pts
 			(xy 35.56 107.95) (xy 35.56 110.49)
 		)
 		(stroke
@@ -7127,7 +7137,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 241.3) (xy 25.4 241.3)
+			(xy 22.86 241.3) (xy 31.75 241.3)
 		)
 		(stroke
 			(width 0)
@@ -7144,16 +7154,6 @@
 			(type default)
 		)
 		(uuid "15065d63-c9f9-4ecc-aa16-5f8f6046108f")
-	)
-	(wire
-		(pts
-			(xy 95.25 260.35) (xy 97.79 260.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "156a2828-6472-45b0-b1e5-2da3079a5800")
 	)
 	(wire
 		(pts
@@ -7214,6 +7214,16 @@
 			(type default)
 		)
 		(uuid "1979bc20-f1c2-4bef-bbe1-63adedba1d6b")
+	)
+	(wire
+		(pts
+			(xy 152.4 260.35) (xy 160.02 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19a59cd3-9e06-42c9-8a54-4f8cd5343927")
 	)
 	(wire
 		(pts
@@ -7717,16 +7727,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 241.3) (xy 31.75 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4625121e-a302-45b2-9b2f-80328a2335f3")
-	)
-	(wire
-		(pts
 			(xy 128.27 41.91) (xy 137.16 41.91)
 		)
 		(stroke
@@ -7787,7 +7787,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 260.35) (xy 25.4 260.35)
+			(xy 22.86 260.35) (xy 31.75 260.35)
 		)
 		(stroke
 			(width 0)
@@ -8087,16 +8087,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 260.35) (xy 160.02 260.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d3dd88f-f4dd-4a8e-b37a-ad893ff741f1")
-	)
-	(wire
-		(pts
 			(xy 309.88 24.13) (xy 309.88 21.59)
 		)
 		(stroke
@@ -8314,16 +8304,6 @@
 			(type default)
 		)
 		(uuid "8aa6a8f7-6e56-4104-8049-fd36b72f1b84")
-	)
-	(wire
-		(pts
-			(xy 95.25 241.3) (xy 97.79 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b0e7950-e0c5-4951-996e-5a075cbac7ba")
 	)
 	(wire
 		(pts
@@ -8547,6 +8527,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 241.3) (xy 160.02 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cede75e-f591-4fa9-81b5-37cf7ebe6047")
+	)
+	(wire
+		(pts
 			(xy 76.2 115.57) (xy 73.66 115.57)
 		)
 		(stroke
@@ -8664,26 +8654,6 @@
 			(type default)
 		)
 		(uuid "a841a7e0-32d4-4228-9388-dd243936cb26")
-	)
-	(wire
-		(pts
-			(xy 30.48 260.35) (xy 31.75 260.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a91fc834-16a5-4ff9-ad9e-0d3883ff8235")
-	)
-	(wire
-		(pts
-			(xy 157.48 241.3) (xy 160.02 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9ff084d-f402-40a7-8802-cb0a25959b99")
 	)
 	(wire
 		(pts
@@ -9184,6 +9154,16 @@
 			(type default)
 		)
 		(uuid "de1bbe9d-2715-4277-b84d-bb91afa1a271")
+	)
+	(wire
+		(pts
+			(xy 90.17 241.3) (xy 97.79 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "decc58d4-d247-4937-887c-c2b4d1a8b7bd")
 	)
 	(wire
 		(pts
@@ -11072,86 +11052,6 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
 					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 154.94 241.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "10d9b657-bd57-461e-ae3b-cea8929c6f51")
-		(property "Reference" "R165"
-			(at 154.94 236.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 154.94 241.3 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 154.94 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 154.94 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2f64e8de-93f6-4085-b0e7-b5353306fc9e")
-		)
-		(pin "2"
-			(uuid "a0394444-bf28-4400-987f-5cc2239aee5c")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
-					(reference "R165")
 					(unit 1)
 				)
 			)
@@ -13202,86 +13102,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 92.71 260.35 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "45c6c045-9868-43e5-bf9b-51057e776b80")
-		(property "Reference" "R164"
-			(at 92.71 255.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 92.71 260.35 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 92.71 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 92.71 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e3041fe4-8d0b-496a-b24c-5202eea3be9a")
-		)
-		(pin "2"
-			(uuid "fa8b6922-c275-447a-a3aa-117da474f61c")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
-					(reference "R164")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
 		(at 22.86 113.03 0)
 		(unit 1)
 		(body_style 1)
@@ -14176,86 +13996,6 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 154.94 260.35 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6f3378a9-561a-4b7a-9d9e-8355e5c70fba")
-		(property "Reference" "R166"
-			(at 154.94 255.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 154.94 260.35 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 154.94 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 154.94 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6a172279-4bcc-485f-8cde-b9ecc37984d3")
-		)
-		(pin "2"
-			(uuid "7bf95da3-8187-406d-8a5b-318f45037d61")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
-					(reference "R166")
 					(unit 1)
 				)
 			)
@@ -17725,86 +17465,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 27.94 260.35 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c76041c6-26be-4d43-a365-79c4b4bec19f")
-		(property "Reference" "R168"
-			(at 27.94 255.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 27.94 260.35 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 27.94 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 27.94 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "53f03f58-774c-489b-8f37-0c80c7989053")
-		)
-		(pin "2"
-			(uuid "1680320b-d929-4019-9031-e1f3975c6bab")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
-					(reference "R168")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 180.34 260.35 180)
 		(unit 1)
@@ -18363,86 +18023,6 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
 					(reference "TH1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 27.94 241.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cff0cc77-9930-4f5f-95a7-8e03f99ee13c")
-		(property "Reference" "R167"
-			(at 27.94 236.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 27.94 241.3 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 27.94 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 27.94 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c2c7a593-589b-4fbd-a650-3291b4982c2e")
-		)
-		(pin "2"
-			(uuid "b2f19dc8-1900-4456-9a0a-1a3440ff4764")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
-					(reference "R167")
 					(unit 1)
 				)
 			)
@@ -19968,86 +19548,6 @@
 			(project "padalec"
 				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 92.71 241.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f6ab8094-cd41-4fb4-aa14-92f9109055dc")
-		(property "Reference" "R163"
-			(at 92.71 236.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 92.71 241.3 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 92.71 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 92.71 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a5592164-e82b-4b51-8451-caf322079f52")
-		)
-		(pin "2"
-			(uuid "8807343a-7b48-4517-bdbc-edb7fb7cb22c")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/fddb304d-0a52-4e5e-9772-501df86db575"
-					(reference "R163")
 					(unit 1)
 				)
 			)
