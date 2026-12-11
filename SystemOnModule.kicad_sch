@@ -18230,7 +18230,7 @@
 		(uuid "215e23b6-cc7a-4ec0-8291-fda799ed57a3")
 	)
 	(label "USBC_host_0.SSTX2_N"
-		(at 740.41 105.41 180)
+		(at 740.41 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18440,7 +18440,7 @@
 		(uuid "35a35474-b0b0-4b0c-8fe8-23d311ae9859")
 	)
 	(label "USBC_host_0.SSRX2_N"
-		(at 740.41 113.03 180)
+		(at 740.41 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18490,7 +18490,7 @@
 		(uuid "4afdfb0a-2a64-4a81-9ac2-ff93a0c92076")
 	)
 	(label "USBC_host_0.D_P"
-		(at 817.88 148.59 0)
+		(at 817.88 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18650,7 +18650,7 @@
 		(uuid "5f3934b4-32b5-4123-8cc5-809f90b61c56")
 	)
 	(label "USBC_host_0.SSTX2_P"
-		(at 740.41 102.87 180)
+		(at 740.41 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19050,7 +19050,7 @@
 		(uuid "8f511d46-0b66-4bab-8119-c7eefa769338")
 	)
 	(label "USBC_host_0.SSRX2_P"
-		(at 740.41 110.49 180)
+		(at 740.41 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19790,7 +19790,7 @@
 		(uuid "eebf216a-a77d-44bf-b054-1350a3b3e754")
 	)
 	(label "USBC_host_0.D_N"
-		(at 817.88 151.13 0)
+		(at 817.88 148.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
