@@ -22185,7 +22185,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 443.23 55.88 0)
 			(hide yes)
 			(show_name no)

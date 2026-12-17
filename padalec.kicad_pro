@@ -62,8 +62,8 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.1,
           "min_island_area": 10.0,
-          "min_thickness": 0.1,
-          "pad_connection": 1,
+          "min_thickness": 0.2,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.2
@@ -146,7 +146,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.15,
+        "min_clearance": 0.05,
         "min_connection": 0.2,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -216,6 +216,7 @@
         0.0,
         0.1,
         0.2,
+        0.3447,
         0.45,
         0.5,
         1.0
@@ -536,7 +537,7 @@
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
+        "microvia_drill": 0.3,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
@@ -553,9 +554,31 @@
         "diff_pair_width": 0.1191,
         "name": "100ohm",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1191,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.5,
+        "name": "50ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3447,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.1,
+        "name": "50ohmTMP",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.45,
         "via_drill": 0.3
@@ -564,11 +587,9 @@
         "clearance": 0.1999,
         "diff_pair_gap": 0.1999,
         "diff_pair_width": 0.1717,
-        "microvia_diameter": 0.0,
-        "microvia_drill": 0.0,
         "name": "85ohm",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "pcb_color": "rgb(128, 255, 37)",
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1717,
         "tuning_profile": "",
@@ -579,11 +600,9 @@
         "clearance": 0.1999,
         "diff_pair_gap": 0.1999,
         "diff_pair_width": 0.1537,
-        "microvia_diameter": 0.0,
-        "microvia_drill": 0.0,
         "name": "90ohm",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1537,
         "tuning_profile": "",
@@ -620,6 +639,10 @@
       {
         "netclass": "100ohm",
         "pattern": "VBUS"
+      },
+      {
+        "netclass": "50ohmTMP",
+        "pattern": "*SD_0*"
       }
     ]
   },
@@ -1007,7 +1030,7 @@
         "uuid": "42a0f1b1-aae8-47cf-a169-752d0b6d3e8d"
       }
     ],
-    "used_designators": "#PWR1-238,BT1-9,C1-145,D1-19,F1,FB1-2,FL1-19,J1-12,JP1-9,L1-7,P1,Q1-10,R1-168,SW1,TH1-2,TP1-11,U1-31,Y1-5,con1-2,u27",
+    "used_designators": "#PWR1-239,BT1-9,C1-145,D1-19,F1,FB1-2,FL1-19,J1-13,JP1-9,L1-7,P1,Q1-10,R1-168,SW1-2,TH1-2,TP1-11,U1-31,Y1-5,con1-2,u27",
     "variants": []
   },
   "sheets": [

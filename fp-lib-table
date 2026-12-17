@@ -11,4 +11,6 @@
 	(lib (name "USB2534-1080AEN") (type "KiCad") (uri "${KIPRJMOD}/USB2534-1080AEN.pretty") (options "") (descr ""))
 	(lib (name "m2") (type "KiCad") (uri "${KIPRJMOD}/Libs/m2/m2.pretty") (options "") (descr ""))
 	(lib (name "ipex") (type "KiCad") (uri "${KIPRJMOD}/ipex.pretty") (options "") (descr ""))
+	(lib (name "molex_104031-0811") (type "KiCad") (uri "${KIPRJMOD}/molex_104031-0811.pretty") (options "") (descr ""))
+	(lib (name "uart_test_pin") (type "KiCad") (uri "${KIPRJMOD}/Libs/uart_test_pin.pretty") (options "") (descr ""))
 )

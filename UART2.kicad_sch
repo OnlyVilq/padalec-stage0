@@ -841,7 +841,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 80.01) (xy 91.44 80.01)
+			(xy 88.9 80.01) (xy 99.06 80.01)
 		)
 		(stroke
 			(width 0)
@@ -948,16 +948,6 @@
 			(type default)
 		)
 		(uuid "e87c0fd5-6d9d-4664-a24f-d09ef4dae01b")
-	)
-	(wire
-		(pts
-			(xy 96.52 80.01) (xy 99.06 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed0856a4-4242-4ff6-8c84-bc9256d7395f")
 	)
 	(wire
 		(pts
@@ -1111,86 +1101,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 93.98 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "77ddc4a3-3bb8-4efc-8da4-c59ef55cebdd")
-		(property "Reference" "R44"
-			(at 93.98 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "33"
-			(at 93.98 77.47 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 93.98 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 93.98 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e115605-0a8b-4933-af57-f530896d3d43")
-		)
-		(pin "2"
-			(uuid "b9699acf-479d-4e54-8bab-32fdca851acb")
-		)
-		(instances
-			(project "padalec"
-				(path "/42a0f1b1-aae8-47cf-a169-752d0b6d3e8d/a5735413-a322-49ab-a9e1-37a1bb9eed3b"
-					(reference "R44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
 		(at 93.98 49.53 90)
 		(unit 1)
 		(body_style 1)
@@ -1303,7 +1213,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "uart_test_pin:uart_test_pin"
 			(at 173.99 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1616,7 +1526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_Small"
+		(property "Value" "10k"
 			(at 101.6 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
