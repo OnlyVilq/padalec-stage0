@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 0.95,
+          "width": 0.975
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -52,7 +52,7 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
+          "corner_radius": 1.0,
           "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
@@ -1030,7 +1030,7 @@
         "uuid": "42a0f1b1-aae8-47cf-a169-752d0b6d3e8d"
       }
     ],
-    "used_designators": "#PWR1-239,BT1-9,C1-145,D1-19,F1,FB1-2,FL1-19,J1-13,JP1-9,L1-7,P1,Q1-10,R1-168,SW1-2,TH1-2,TP1-11,U1-31,Y1-5,con1-2,u27",
+    "used_designators": "#PWR1-240,BT1-9,C1-145,D1-19,F1,FB1-2,FL1-19,J1-13,JP1-9,L1-7,P1,Q1-10,R1-168,SW1-2,TH1-2,TP1-11,U1-31,Y1-5,con1-2,u27",
     "variants": []
   },
   "sheets": [
