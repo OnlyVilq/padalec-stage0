@@ -1,0 +1,236 @@
+** Drc report for padalec.kicad_pcb **
+** Created on 2026-12-23T01:10:34 **
+** Report includes: Errors **
+
+** Found 54 DRC violations **
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(204.3629 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(203.6629 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(204.3629 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(203.6629 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(204.3629 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(203.6629 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(204.3629 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(203.6629 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(204.3629 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(203.6629 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(204.3629 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(203.6629 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1250 mm)
+    Local override; error
+    @(30.2000 mm, 9.3000 mm): Track [/Zasilanie/CCFG] on F.Cu, length 5.2750 mm
+    @(31.6000 mm, 9.9500 mm): Via [/Zasilanie/Therm] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(192.8568 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_N] on F.Cu - B.Cu
+    @(193.5568 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(192.8568 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_N] on F.Cu - B.Cu
+    @(193.5568 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(192.8568 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_N] on F.Cu - B.Cu
+    @(193.5568 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(192.8568 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_N] on F.Cu - B.Cu
+    @(193.5568 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(192.8568 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_N] on F.Cu - B.Cu
+    @(193.5568 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(192.8568 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_N] on F.Cu - B.Cu
+    @(193.5568 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1411 mm)
+    Local override; error
+    @(216.0800 mm, 110.5175 mm): Pad 3 [unconnected-(U3-NC-Pad3)] of U3 on F.Cu
+    @(216.0800 mm, 109.8290 mm): Track [/microSD/CM] on F.Cu, length 0.6068 mm
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1226 mm)
+    Local override; error
+    @(215.1000 mm, 108.6000 mm): Via [GND] on F.Cu - B.Cu
+    @(214.5800 mm, 107.7675 mm): Track [/microSD/DAT0] on F.Cu, length 4.1000 mm
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1226 mm)
+    Local override; error
+    @(215.1000 mm, 109.3000 mm): Via [GND] on F.Cu - B.Cu
+    @(214.5800 mm, 107.7675 mm): Track [/microSD/DAT0] on F.Cu, length 4.1000 mm
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1959 mm)
+    Local override; error
+    @(224.5625 mm, 52.9500 mm): Via [GND] on F.Cu - B.Cu
+    @(225.4500 mm, 53.5500 mm): Pad 2 [/USB-internal/vbus_det] of R53 on B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(191.3068 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0068 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(191.3068 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0068 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(191.3068 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0068 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(191.3068 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0068 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(191.3068 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0068 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(191.3068 mm, 110.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0068 mm, 110.5000 mm): Via [/PCIE/PICE_C.REFCLK_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(142.8000 mm, 3.5750 mm): Via [<no net>] on F.Cu - B.Cu
+    @(142.1000 mm, 3.5750 mm): Via [/PCIE/3v3_PCIE_B] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(142.8000 mm, 3.5750 mm): Via [<no net>] on F.Cu - B.Cu
+    @(142.1000 mm, 3.5750 mm): Via [/PCIE/3v3_PCIE_B] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(142.8000 mm, 3.5750 mm): Via [<no net>] on F.Cu - B.Cu
+    @(142.8000 mm, 4.2750 mm): Via [/PCIE/3v3_PCIE_B] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(142.8000 mm, 3.5750 mm): Via [<no net>] on F.Cu - B.Cu
+    @(143.5000 mm, 3.5750 mm): Via [/PCIE/3v3_PCIE_B] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(142.8000 mm, 3.5750 mm): Via [<no net>] on F.Cu - B.Cu
+    @(143.5000 mm, 3.5750 mm): Via [/PCIE/3v3_PCIE_B] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(142.8000 mm, 3.5750 mm): Via [<no net>] on F.Cu - B.Cu
+    @(142.8000 mm, 4.2750 mm): Via [/PCIE/3v3_PCIE_B] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(202.1129 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(202.8129 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_N] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(202.1129 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(202.8129 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_N] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(202.1129 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(202.8129 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_N] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(202.1129 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(202.8129 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_N] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(202.1129 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(202.8129 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_N] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(202.1129 mm, 92.2902 mm): Via [GND] on F.Cu - B.Cu
+    @(202.8129 mm, 92.2902 mm): Via [/PCIE/PICE_D.REFCLK_N] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(255.7625 mm, -58.1250 mm): Pad A1 [GND] of P1 on F.Cu
+    @(256.2625 mm, -58.1250 mm): Pad A2 [/RK3588/USBC_host_0.SSTX_P] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(256.7625 mm, -58.1250 mm): Pad A3 [/RK3588/USBC_host_0.SSTX_N] of P1 on F.Cu
+    @(256.2625 mm, -58.1250 mm): Pad A2 [/RK3588/USBC_host_0.SSTX_P] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(256.7625 mm, -58.1250 mm): Pad A3 [/RK3588/USBC_host_0.SSTX_N] of P1 on F.Cu
+    @(257.2625 mm, -58.1250 mm): Pad A4 [/USB-external/5v5_C0] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(257.7625 mm, -58.1250 mm): Pad A5 [/USB-external/USB 3.x C/CC1] of P1 on F.Cu
+    @(257.2625 mm, -58.1250 mm): Pad A4 [/USB-external/5v5_C0] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(257.7625 mm, -58.1250 mm): Pad A5 [/USB-external/USB 3.x C/CC1] of P1 on F.Cu
+    @(258.2625 mm, -58.1250 mm): Pad A6 [/RK3588/USBC_host_0.D_P] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(258.7625 mm, -58.1250 mm): Pad A7 [/RK3588/USBC_host_0.D_N] of P1 on F.Cu
+    @(258.2625 mm, -58.1250 mm): Pad A6 [/RK3588/USBC_host_0.D_P] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(259.2625 mm, -58.1250 mm): Pad A8 [/RK3588/USBC_host_0.SBU1] of P1 on F.Cu
+    @(258.7625 mm, -58.1250 mm): Pad A7 [/RK3588/USBC_host_0.D_N] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(259.7625 mm, -58.1250 mm): Pad A9 [/USB-external/5v5_C0] of P1 on F.Cu
+    @(259.2625 mm, -58.1250 mm): Pad A8 [/RK3588/USBC_host_0.SBU1] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(259.7625 mm, -58.1250 mm): Pad A9 [/USB-external/5v5_C0] of P1 on F.Cu
+    @(260.2625 mm, -58.1250 mm): Pad A10 [/RK3588/USBC_host_0.SSRX2_N] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(260.7625 mm, -58.1250 mm): Pad A11 [/RK3588/USBC_host_0.SSRX2_P] of P1 on F.Cu
+    @(260.2625 mm, -58.1250 mm): Pad A10 [/RK3588/USBC_host_0.SSRX2_N] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(260.7625 mm, -58.1250 mm): Pad A11 [/RK3588/USBC_host_0.SSRX2_P] of P1 on F.Cu
+    @(261.2625 mm, -58.1250 mm): Pad A12 [GND] of P1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(260.7625 mm, -58.1250 mm): Pad B2 [/RK3588/USBC_host_0.SSTX2_P] of P1 on B.Cu
+    @(261.2625 mm, -58.1250 mm): Pad B1 [GND] of P1 on B.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(260.7625 mm, -58.1250 mm): Pad B2 [/RK3588/USBC_host_0.SSTX2_P] of P1 on B.Cu
+    @(260.2625 mm, -58.1250 mm): Pad B3 [/RK3588/USBC_host_0.SSTX2_N] of P1 on B.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(259.7625 mm, -58.1250 mm): Pad B4 [/USB-external/5v5_C0] of P1 on B.Cu
+    @(260.2625 mm, -58.1250 mm): Pad B3 [/RK3588/USBC_host_0.SSTX2_N] of P1 on B.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(259.2625 mm, -58.1250 mm): Pad B5 [/USB-external/USB 3.x C/CC2] of P1 on B.Cu
+    @(259.7625 mm, -58.1250 mm): Pad B4 [/USB-external/5v5_C0] of P1 on B.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(257.7625 mm, -58.1250 mm): Pad B8 [/RK3588/USBC_host_0.SBU2] of P1 on B.Cu
+    @(257.2625 mm, -58.1250 mm): Pad B9 [/USB-external/5v5_C0] of P1 on B.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(256.7625 mm, -58.1250 mm): Pad B10 [/RK3588/USBC_host_0.SSRX_N] of P1 on B.Cu
+    @(256.2625 mm, -58.1250 mm): Pad B11 [/RK3588/USBC_host_0.SSRX_P] of P1 on B.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(256.7625 mm, -58.1250 mm): Pad B10 [/RK3588/USBC_host_0.SSRX_N] of P1 on B.Cu
+    @(257.2625 mm, -58.1250 mm): Pad B9 [/USB-external/5v5_C0] of P1 on B.Cu
+[clearance]: Clearance violation ( clearance 0.1999 mm; actual 0.1200 mm)
+    Local override; error
+    @(255.7625 mm, -58.1250 mm): Pad B12 [GND] of P1 on B.Cu
+    @(256.2625 mm, -58.1250 mm): Pad B11 [/RK3588/USBC_host_0.SSRX_P] of P1 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
