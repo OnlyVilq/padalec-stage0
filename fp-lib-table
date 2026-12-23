@@ -13,4 +13,7 @@
 	(lib (name "ipex") (type "KiCad") (uri "${KIPRJMOD}/ipex.pretty") (options "") (descr ""))
 	(lib (name "molex_104031-0811") (type "KiCad") (uri "${KIPRJMOD}/molex_104031-0811.pretty") (options "") (descr ""))
 	(lib (name "uart_test_pin") (type "KiCad") (uri "${KIPRJMOD}/Libs/uart_test_pin.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/Libs/Library.pretty") (options "") (descr ""))
+	(lib (name "molex-105450-0101") (type "KiCad") (uri "${KIPRJMOD}/Libs/molex-105450-0101.pretty") (options "") (descr ""))
+	(lib (name "molex-204711-0101 ") (type "KiCad") (uri "${KIPRJMOD}/Libs/molex-204711-0101 .pretty") (options "") (descr ""))
 )
